@@ -1,1 +1,1 @@
-# National-Artificial-intelligence-.org
+# National-Artificial-intelligence.org
